@@ -1,0 +1,14 @@
+flask==3.0.3
+flask-socketio==5.3.6
+python-socketio==5.11.2
+python-engineio==4.9.1
+simple-websocket==1.0.0
+werkzeug==3.0.3
+mss==9.0.1
+pillow==10.4.0
+psutil==6.0.0
+opencv-python==4.10.0.84
+sounddevice==0.4.7
+numpy==2.0.1
+pynput==1.7.7
+pyinstaller==6.9.0websocket-client==1.8.0

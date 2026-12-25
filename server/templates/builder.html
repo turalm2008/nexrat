@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexRAT - Builder</title>
+<link rel="stylesheet" href="/static/panel.css">
+<style>
+body{overflow:auto;background:#0a0c10;margin:0}
+.wrap{max-width:820px;margin:0 auto;padding:24px}
+h1{font-size:18px;letter-spacing:3px;color:#4fd1c5;margin:0 0 4px}
+.sub{color:#5c6779;font-size:12px;margin-bottom:18px}
+.sub a{color:#7dd3fc;text-decoration:none}
+.card{background:#11151c;border:1px solid #1e2530;border-radius:10px;padding:18px;margin-bottom:16px}
+label{display:block;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#5c6779;margin:12px 0 5px}
+.w100{width:100%;box-sizing:border-box}
+.two{display:flex;gap:12px}
+.two>div{flex:1}
+pre{height:300px;overflow:auto;margin:0;background:#05070a;border:1px solid #1b2330;border-radius:8px;padding:10px;font:12px Consolas,monospace;color:#9ae6b4;white-space:pre-wrap;word-break:break-all}
+.dl{display:block;margin-top:12px;padding:12px;background:#4fd1c5;color:#06231f;border-radius:6px;text-align:center;font-weight:700;text-decoration:none}
+table{width:100%;border-collapse:collapse;font-size:12px}
+td{padding:6px 0;border-bottom:1px solid #161d27;color:#a9b4c4}
+td a{color:#7dd3fc;text-decoration:none}
+.hint{font-size:11px;color:#5c6779;margin-top:5px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>NEXRAT BUILDER</h1>
+<div class="sub">Hedef unvanini yaz, exe-ni yig, yukle. <a href="/">Panele qayit</a></div>
+
+<div class="card">
+  <label for="host">Server unvani (IP / DDNS)</label>
+  <input id="host" class="w100" placeholder="192.168.1.76">
+  <div class="two">
+    <div>
+      <label for="port">Port</label>
+      <input id="port" class="w100" value="8000">
+    </div>
+    <div>
+      <label for="name">Fayl adi</label>
+      <input id="name" class="w100" value="NexAgent">
+    </div>
+  </div>
+  <label for="key">Agent key (server ile eyni olmali)</label>
+  <input id="key" class="w100">
+  <div class="hint">LAN: 192.168.1.76 - Internet: DDNS unvani yaz</div>
+  <button id="go" style="width:100%;margin-top:16px" onclick="start()">BUILD ET</button>
+  <div id="dzone"></div>
+</div>
+
+<div class="card">
+  <label>Jurnal</label>
+  <pre id="log">Gozlenilir...</pre>
+</div>
+
+<div class="card">
+  <label>Son buildler</label>
+  <table id="recent"></table>
+</div>
+</div>
+
+<script src="/static/builder.js" defer></script>
+</body>
+</html>

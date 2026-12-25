@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<title>NexRAT - Giris</title>
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;height:100vh;display:grid;place-items:center;background:#0a0c10;color:#cfd6e4;font:14px/1.5 "Segoe UI",system-ui,sans-serif}
+  .card{width:320px;padding:28px;border-radius:10px;background:#11151c;border:1px solid #1e2530;box-shadow:0 20px 60px #000a}
+  h1{margin:0 0 4px;font-size:20px;letter-spacing:2px;color:#4fd1c5}
+  p{margin:0 0 20px;font-size:12px;color:#5c6779}
+  input{width:100%;padding:10px 12px;margin-bottom:10px;border-radius:6px;border:1px solid #232b38;background:#0c1016;color:#dbe3f0;outline:none}
+  input:focus{border-color:#4fd1c5}
+  button{width:100%;padding:11px;border:0;border-radius:6px;cursor:pointer;background:#4fd1c5;color:#06231f;font-weight:700}
+  .err{color:#f87171;font-size:12px;margin-bottom:12px}
+</style>
+</head>
+<body>
+<form class="card" method="post">
+  <h1>NEXRAT</h1>
+  <p>Remote Administration Panel</p>
+  {% if error %}<div class="err">{{ error }}</div>{% endif %}
+  <input name="user" placeholder="Istifadeci adi" autofocus>
+  <input name="pass" type="password" placeholder="Sifre">
+  <button type="submit">Daxil ol</button>
+</form>
+</body>
+</html>
